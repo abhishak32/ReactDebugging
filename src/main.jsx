@@ -1,6 +1,6 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import App from "./DevTools.jsx";
+import App from "./useEffectDemo.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
